@@ -7,6 +7,8 @@ image = "ghcr.io/viren070/aiostreams:latest"
 [env]
 HOST = "0.0.0.0"
 PORT = "3000"
+REGEX_FILTER_ACCESS = "all"
+SEL_SYNC_ACCESS = "all"
 
 [[mounts]]
 destination = "/app/data"
