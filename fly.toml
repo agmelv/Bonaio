@@ -26,7 +26,4 @@ protocol = "tcp"
   [[services.ports]]
   handlers = [ "tls", "http" ]
   port = 443
-  
-  environment:
-  - SEL_SYNC_ACCESS=all
-  - REGEX_FILTER_ACCESS=all
+
