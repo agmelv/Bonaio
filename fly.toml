@@ -9,6 +9,7 @@ HOST = "0.0.0.0"
 PORT = "3000"
 REGEX_FILTER_ACCESS = "all"
 SEL_SYNC_ACCESS = "all"
+TRUSTED_UUIDS = "5db294b8-b9de-4c3f-a5a9-50a7b1020d5d"
 
 [[mounts]]
 destination = "/app/data"
