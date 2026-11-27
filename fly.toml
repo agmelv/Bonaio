@@ -1,5 +1,10 @@
+# fly.toml app configuration file generated for bonaio on 2026-11-27T23:56:50Z
+#
+# See https://docs.fly.io/reference/configuration for information about how to use this file.
+#
+
 app = "bonaio"
-primary_region = "iad"
+primary_region = 'iad'
 
 [build]
 image = "ghcr.io/viren070/aiostreams:latest"
@@ -30,3 +35,5 @@ protocol = "tcp"
   handlers = [ "tls", "http" ]
   port = 443
 
+[deploy]
+  strategy = 'immediate'
